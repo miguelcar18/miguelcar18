@@ -1,3 +1,5 @@
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f172a&height=200&section=header&text=Miguel%20Carmona&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%26%20Backend%20Developer%20%7C%20PHP%20%E2%80%A2%20Laravel%20%E2%80%A2%20Vue.js&descAlignY=60&descSize=18)
+
 # ¡Hola! Soy Miguel Carmona
 
 Ingeniero de Sistemas y **Desarrollador Web Full Stack & Backend** con más de 8 años de experiencia en el desarrollo de software, especializado en PHP, Laravel, JavaScript, optimización de bases de datos relacionales y APIs RESTful, con conocimientos en administración de servidores (WHM/cPanel) e integración de entornos con Docker para optimizar flujos de trabajo y despliegue.
