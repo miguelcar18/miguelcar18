@@ -1,6 +1,6 @@
-# ¡Hola! Soy Miguel Carmona 👋
+# ¡Hola! Soy Miguel Carmona
 
-Ingeniero de Sistemas y **Desarrollador Web Full Stack & Backend** con más de 8 años de experiencia creando soluciones escalables, APIs RESTful e integraciones complejas de comercio electrónico y CRM.
+Ingeniero de Sistemas y **Desarrollador Web Full Stack & Backend** con más de 8 años de experiencia en el desarrollo de software, especializado en PHP, Laravel, JavaScript, optimización de bases de datos relacionales y APIs RESTful, con conocimientos en administración de servidores (WHM/cPanel) e integración de entornos con Docker para optimizar flujos de trabajo y despliegue.
 
 - 🔭 Actualmente trabajando como **PHP/Laravel Support Developer** y desarrollando aplicaciones web a medida.
 - 🌱 Enfocado en buenas prácticas y optimización de rendimiento en backend.
