@@ -1,4 +1,4 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Full%20Stack%20%26%20Backend&fontSize=45&fontAlignY=38&desc=PHP%20%7C%20Laravel%20%7C%20JavaScript%20%7C%20Vue.js%20%7C%20Docker&descAlignY=60&descSize=18)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Miguel%20Carmona&fontSize=50&fontAlignY=38&desc=Full%20Stack%20and%20Backend%20Developer&descAlignY=60&descSize=18)
 
 # Mi perfil
 
